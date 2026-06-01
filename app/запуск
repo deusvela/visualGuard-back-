@@ -1,0 +1,3 @@
+cd "D:\User\User\Desktop\Магистерская работа\проект VisualGuard\backend"
+.\venv\Scripts\Activate.ps1
+python -m uvicorn app.main:app --reload --port 8000

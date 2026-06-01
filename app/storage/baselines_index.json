@@ -1,0 +1,14 @@
+{
+  "https://chatgpt.com/c/69fba016-31e4-838f-bd39-3a18074d4ae4": {
+    "baselineId": "3ff97715-ba24-406e-8485-0713c001520f",
+    "pageUrl": "https://chatgpt.com/c/69fba016-31e4-838f-bd39-3a18074d4ae4",
+    "createdAt": "2026-05-28T18:43:18.790760+00:00",
+    "updatedAt": "2026-05-28T18:43:18.790760+00:00"
+  },
+  "chrome://extensions/": {
+    "baselineId": "979256a8-35f3-4004-8c5f-f504ccaf9b2b",
+    "pageUrl": "chrome://extensions/",
+    "createdAt": "2026-05-28T18:59:53.669302+00:00",
+    "updatedAt": "2026-05-28T18:59:53.669302+00:00"
+  }
+}
